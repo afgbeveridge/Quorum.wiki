@@ -3,11 +3,11 @@ There is a simple console app in the main solution, that executes a quorum state
 
 ## Configuration
 There are some app settings that are used to control behaviour. All except quorum.environment have default values.
-* quorum.environment - a comma separated list of all host names that form the quorum 'net'. No default.
-* quorum.http.listenerPort - the port the HttpListener should be active on. Default 9999.
-* quorum.machine.strength - the notable 'quality' of self. Can be Compute, IO or Memory. Default is Compute.
-* quorum.discoveryPeriodMs - the period of neighbour discovery, used to validate the state of the quorum. Default is 10000.
-* quorum.http.responseLimit - the expected maximum response time (in ms) to a query across the quorum. Default 2000
+* _quorum.environment_ - a comma separated list of all host names that form the quorum 'net'. No default.
+* _quorum.http.listenerPort_ - the port the HttpListener should be active on. Default 9999.
+* _quorum.machine.strength_ - the notable 'quality' of self. Can be Compute, IO or Memory. Default is Compute.
+* _quorum.discoveryPeriodMs_ - the period of neighbour discovery, used to validate the state of the quorum. Default is 10000.
+* _quorum.http.responseLimit_ - the expected maximum response time (in ms) to a query across the quorum. Default 2000
 
 ## HttpListener configuration
 If you receive errors such as 503 or bad gateway when a quorum member attempts to contact another, it may be that you will need to 'open' the port to HttpListener use. The command below (executed as Admin) allows http traffic for my-PC on port 9999 from 'everyone'.
