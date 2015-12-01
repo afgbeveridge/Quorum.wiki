@@ -9,8 +9,9 @@ Before you can use the qcc, you should configure it with some minor details. Not
 
 Required configuration is:
 
+* The desired transport mechanism - either http or tcp
 * List of comma separated names of machines that will be part of the quorum
-* The TCP port all quorum machines will be listening on
+* The port all quorum machines will be listening on
 * The time-out for querying any member of the quorum
 
 An example view is:
