@@ -4,9 +4,9 @@ There is a simple console app in the main solution, that executes a quorum state
 ## Configuration
 There are some app settings that are used to control behaviour. All except quorum.environment have default values.
 * _quorum.environment_ - a comma separated list of all host names that form the quorum 'net'. No default.
-* _quorum.listenerPort_ - the port the HttpListener should be active on. Default 9999.
+* _quorum.listenerPort_ - the port the console app will be active on. Default 9999.
 * _quorum.machine.strength_ - the notable 'quality' of self. Can be Compute, IO or Memory. Default is Compute.
-* _quorum.discoveryPeriodMs_ - the period of neighbour discovery, used to validate the state of the quorum. Default is 5000.
+* _quorum.discoveryPeriodMs_ - the period of neighbour discovery, used to validate the state of the quorum. Default is 15000.
 * _quorum.responseLimit_ - the expected maximum response time (in ms) to a query across the quorum. Default 2000
 
 ## HttpListener configuration
