@@ -20,3 +20,10 @@ If the communication sub system fails, it is possible for the quorum to enter a 
 Just type _ConsoleQuorum http_ or _ConsoleQuorum tcp_ at a command line. The boot process enters the discovery state immediately, and if there are other neighbours, they will be absorbed into the quorum. If there is no master, an election occurs. Upon election results, a single member will be master, and any other neighbours will transition to a quiescent state.
 
 Obviously, a more compelling test is to include at least two machines in the quorum. When the app is running, typing x <ENTER> will transition to the death state.
+
+## Using the control centre
+Set up a new web site using the IIS manager, ensuring the app pool is in integrated mode and using the .NET 4.0 CLR. Let's say you bind it to port 8085; navigate to the site at http://localhost:8085/. You'll be told you need to set up configuration, and redirected to that page. 
+
+Assuming you are happy with the defaults (http transport and so on), enter the name of your own machine (must be the name, and not the IP address). Navigate back to the Home page, and the page should display correctly.
+
+If you now start an HTTP transport quorum console app (see above), after a few seconds your machine name should change to showing a green traffic light.
