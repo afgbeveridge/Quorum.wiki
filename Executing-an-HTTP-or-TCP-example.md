@@ -5,11 +5,8 @@ It's primary use is for testing the basic quorum machinery and the installation 
 
 ## Configuration
 There are some app settings that are used to control behaviour. All except quorum.environment have default values.
-* _quorum.environment_ - a comma separated list of all host names that form the quorum 'net'. No default.
-* _quorum.listenerPort_ - the port the console app will be active on. Default 9999.
-* _quorum.machine.strength_ - the notable 'quality' of self. Can be Compute, IO or Memory. Default is Compute.
-* _quorum.discoveryPeriodMs_ - the period of neighbour discovery, used to validate the state of the quorum. Default is 15000.
-* _quorum.responseLimit_ - the expected maximum response time (in ms) to a query across the quorum. Default 2000
+
+See [here](https://github.com/afgbeveridge/Quorum/wiki/Configuration-Reference) for a full list.
 
 ## HttpListener configuration
 If you receive errors such as 503 or bad gateway when a quorum member attempts to contact another, it may be that you will need to 'open' the port to HttpListener use. The command below (executed as Admin) allows http traffic for my-PC on port 9999 from 'everyone'.
