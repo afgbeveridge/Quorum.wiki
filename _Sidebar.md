@@ -6,7 +6,7 @@
 * [Executing an example](https://github.com/afgbeveridge/Quorum/wiki/Executing-an-HTTP-or-TCP-example)
 
 **Windows Service**
-* [Build](https://github.com/afgbeveridge/Quorum/wiki/Control-Centre)
+* [Build](https://github.com/afgbeveridge/Quorum/wiki/Quorum-Windows-service-build)
 * [Implement the worker](https://github.com/afgbeveridge/Quorum/wiki/Configuration-Reference)
 
 **Guides**
