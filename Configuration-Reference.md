@@ -12,3 +12,6 @@ Reasonable defaults are provided for all configuration items except quorum.envir
 * _quorum.tcp.backlogSize_ - the number of pending requests allowed. Default 5.
 * _quorum.tcp.frameSizeSpecificationLength_ - the number of bytes used in inbound requests to hold the length of that request. The standard default is 6.
 * _quorum.tcp.connectionTimeout_ - the maximum time in milliseconds to wait for a TCP connection 'handshake'. Default 1000.
+
+### Windows Service specific
+* quorum.workerTypeAssembly - the assembly that contains a worker implementation for the Windows service to use. No default.
