@@ -2,6 +2,17 @@ It is recommended that you use Visual Studio 2015 and therefore will need to ins
 
 https://visualstudiogallery.msdn.microsoft.com/f1cc3f3e-c300-40a7-8797-c509fb8933b9
 
+There are two app.config appSettings that must be set correctly before building:
+
+    <add key="quorum.environment" value="my-machine" />
+    <add key="quorum.workerTypeAssembly" value="WorkerAdapterExample" />
+
+They are:
+* _quorum.environment_ - a comma separated list of machine names in the quorum.
+* _quorum.workerTypeAssembly_ - the assembly that has the work implementation contained within it. The project WorkerAdapterExample in the solution contains an empty implementation that can be modified to suit
+
+See [here](https://github.com/afgbeveridge/Quorum/wiki/Configuration-Reference) for a full configuration reference.
+
 Once installed:
 
 * Open the Quorum solution 
