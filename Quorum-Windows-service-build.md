@@ -9,3 +9,5 @@ Once installed:
 * Right click for the VS menu, and build
 
 This will have created an installer that installs the service, and has an empty worker associated with it. The next step describes implementing a useful worker.
+
+The Quorum Windows service project is _excluded_ from the build by default, but you can easily include it by changing options under Build/Configuration Manager.
