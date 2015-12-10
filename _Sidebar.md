@@ -7,3 +7,4 @@
 
 **Guides**
 * [Control Centre Guide](https://github.com/afgbeveridge/Quorum/wiki/Control-Centre)
+* [Configuration Reference](https://github.com/afgbeveridge/Quorum/wiki/Configuration-Reference)
