@@ -5,6 +5,10 @@
 * [IIS - Control Centre](https://github.com/afgbeveridge/Quorum/wiki/IIS:-Control-Centre)
 * [Executing an example](https://github.com/afgbeveridge/Quorum/wiki/Executing-an-HTTP-or-TCP-example)
 
+**Windows Service**
+* [Build](https://github.com/afgbeveridge/Quorum/wiki/Control-Centre)
+* [Implement the worker](https://github.com/afgbeveridge/Quorum/wiki/Configuration-Reference)
+
 **Guides**
 * [Control Centre Guide](https://github.com/afgbeveridge/Quorum/wiki/Control-Centre)
 * [Configuration Reference](https://github.com/afgbeveridge/Quorum/wiki/Configuration-Reference)
