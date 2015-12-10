@@ -3,12 +3,12 @@ Reasonable defaults are provided for all configuration items except quorum.envir
 ### General
 * _quorum.environment_ - comma separated list of machine names that form the quorum. No default.
 * _quorum.listenerPort_ - the TCP port on which quorum members communicate. Default 9999.
-* _quorum.machine.strength_ - the relative strength of an individual machine. Can be Compute, IO or Memory.
+* _quorum.machine.strength_ - the relative strength of an individual machine. Can be Compute, IO or Memory. Default Compute.
 * _quorum.discoveryPeriodMs_ - the time in milliseconds for each member to wait until checking the quorum state. Default is 30000.
 * _quorum.responseLimit_ - the maximum time in milliseconds for a quorum member to respond to a query. Default 5000.
 * _quorum.transport_ - the transport mechanism to be used - either http or tcp. Default http.
 
 ### TCP specific
 * _quorum.tcp.backlogSize_ - the number of pending requests allowed. Default 5.
-* _quorum.tcp.frameSizeSpecificationLength_ - the number of bytes used in inbound requests to hold the length of that request. Default is 6.
+* _quorum.tcp.frameSizeSpecificationLength_ - the number of bytes used in inbound requests to hold the length of that request. The standard default is 6.
 * _quorum.tcp.connectionTimeout_ - the maximum time in milliseconds to wait for a TCP connection 'handshake'. Default 1000.
