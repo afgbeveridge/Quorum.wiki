@@ -14,4 +14,4 @@ Reasonable defaults are provided for all configuration items except quorum.envir
 * _quorum.tcp.connectionTimeout_ - the maximum time in milliseconds to wait for a TCP connection 'handshake'. Default 1000.
 
 ### Windows Service specific
-* quorum.workerTypeAssembly - the assembly that contains a worker implementation for the Windows service to use. No default.
+* _quorum.workerTypeAssembly_ - the assembly that contains a worker implementation for the Windows service to use. No default.
