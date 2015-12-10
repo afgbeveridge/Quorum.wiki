@@ -19,3 +19,6 @@ If the communication sub system fails, it is possible for the quorum to enter a 
 Just type _ConsoleQuorum http_ or _ConsoleQuorum tcp_ at a command line. The boot process enters the discovery state immediately, and if there are other neighbours, they will be absorbed into the quorum. If there is no master, an election occurs. Upon election results, a single member will be master, and any other neighbours will transition to a quiescent state.
 
 Obviously, a more compelling test is to include at least two machines in the quorum. When the app is running, typing x <ENTER> will transition to the death state.
+
+## Observe behaviour
+If you have set up the control centre as per the previous step, navigating to the web site home page should show at least your machine name as being in existence as a quorum member. If you are using the same transport for the console app and the web site, you should see the 'traffic light' relating to your machine name change from red to green.
