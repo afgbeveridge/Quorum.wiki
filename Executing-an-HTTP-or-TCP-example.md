@@ -8,6 +8,8 @@ There are some app settings that are used to control behaviour. All except quoru
 
 See [here](https://github.com/afgbeveridge/Quorum/wiki/Configuration-Reference) for a full list.
 
+You must edit quorum.environment in app.config with settings for your environment before building and running the console app.
+
 ## HttpListener configuration
 If you receive errors such as 503 or bad gateway when a quorum member attempts to contact another, it may be that you will need to 'open' the port to HttpListener use. The command below (executed as Admin) allows http traffic for my-PC on port 9999 from 'everyone'.
 
