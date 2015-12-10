@@ -1,0 +1,11 @@
+It is recommended that you use Visual Studio 2015 and therefore will need to install this extension:
+
+https://visualstudiogallery.msdn.microsoft.com/f1cc3f3e-c300-40a7-8797-c509fb8933b9
+
+Once installed:
+
+* Open the Quorum solution 
+* Find the project QuorumWindowsService
+* Right click for the VS menu, and build
+
+This will have created an installer that installs the service, and has an empty worker associated with it. The next step describes implementing a useful worker.
