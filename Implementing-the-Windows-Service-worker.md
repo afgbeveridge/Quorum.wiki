@@ -1,3 +1,32 @@
+### Overview
+When a quorum member is elected the master, it will create a TPL task that handles the execution of a instance of a type implementing the interface _IMasterWorkAdapter_. For convenience, an abstract base implementation is provided, _BaseMasterWorkAdapter_.
+
+### Method Work()
+This method is called to indicate that the next unit of work (whatever that might be) should be executed. 
+
+Key points:
+* Implementations should not be long running
+* Care must be taken not to propagate exceptions up through the base type. That is, all exceptions must be handled by the implementation of Work(). 
+* To inform the base type that the worker adapter should not be considered viable is achieved by returning !ContinueExecuting 
+* To inform the base type that the worker adapter is viable and should continue executing is achieved by returning ContinueExecuting
+* Calling the WorkUnitExecuted() increments the number of work units the worker adapter has executed. This is used by the Control Centre for display purposes
+
+### Method Stopping()
+This method is called to indicate that the worker adapter should clean up and prepare to be retired. 
+
+Key points:
+* Implementations should not be long running
+* Care must be taken not to propagate exceptions up through the base type. That is, all exceptions must be handled by the implementation of Stopping(). 
+
+### Method Stopped()
+This method is called to indicate that the worker adapter is now at a stop. 
+
+Key points:
+* Implementations should not be long running
+* Care must be taken not to propagate exceptions up through the base type. That is, all exceptions must be handled by the implementation of Stopped().
+* Stopped is a semantic nicety - it is not expected to do much more than perhaps log an exit message
+ 
+### Example (non utility) class provided
 
  `   public class WorkerAdapter : BaseMasterWorkAdapter {`
 
