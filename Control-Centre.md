@@ -14,6 +14,8 @@ Required configuration is:
 * The port all quorum machines will be listening on
 * The time-out for querying any member of the quorum
 
+Pressing 'Shallow scan' examines the local network and inserts a comma separated list of machine names as discovered. This _does_ not necessarily mean they are quorum capable.
+
 An example view is:
 ![](https://github.com/afgbeveridge/Quorum/blob/master/Wiki/Configuration-Example.PNG)
 
