@@ -2,6 +2,7 @@
 
 **Build and base set up**
 * [Building](https://github.com/afgbeveridge/Quorum/wiki/Building)
+* [IIS - Control Centre](https://github.com/afgbeveridge/Quorum/wiki/IIS:-Control-Centre)
 * [Executing an example](https://github.com/afgbeveridge/Quorum/wiki/Executing-an-HTTP-or-TCP-example)
 
 **Guides**
