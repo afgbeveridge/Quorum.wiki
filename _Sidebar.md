@@ -7,7 +7,7 @@
 
 **Windows Service**
 * [Build](https://github.com/afgbeveridge/Quorum/wiki/Quorum-Windows-service-build)
-* [Implement the worker](https://github.com/afgbeveridge/Quorum/wiki/Configuration-Reference)
+* [Implement the worker](https://github.com/afgbeveridge/Quorum/wiki/Implementing-the-Windows-Service-worker)
 
 **Guides**
 * [Control Centre Guide](https://github.com/afgbeveridge/Quorum/wiki/Control-Centre)
