@@ -23,4 +23,4 @@ Just type _ConsoleQuorum http_ or _ConsoleQuorum tcp_ at a command line. The boo
 Obviously, a more compelling test is to include at least two machines in the quorum. When the app is running, typing x <ENTER> will transition to the death state.
 
 ## Observe behaviour
-If you have set up the control centre as per the previous step, navigating to the web site home page should show at least your machine name as being in existence as a quorum member. If you are using the same transport for the console app and the web site, you should see the 'traffic light' relating to your machine name change from red to green.
+If you have set up the control centre as per the previous step, navigating to the web site home page should show at least your machine name as being in existence as a quorum member. If you are using the same transport type (http or tcp) for the console app and the web site, you should see the 'traffic light' relating to your machine name change from red to green.
