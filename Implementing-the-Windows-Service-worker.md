@@ -7,8 +7,8 @@ This method is called to indicate that the next unit of work (whatever that migh
 Key points:
 * Implementations should not be long running
 * Care must be taken not to propagate exceptions up through the base type. That is, all exceptions must be handled by the implementation of Work(). 
-* To inform the base type that the worker adapter should not be considered viable is achieved by returning !ContinueExecuting 
-* To inform the base type that the worker adapter is viable and should continue executing is achieved by returning ContinueExecuting
+* To inform the base type that the worker adapter should not be considered viable is achieved by returning WorkResult.Conclude 
+* To inform the base type that the worker adapter is viable and should continue executing is achieved by returning WorkResult.KeepWorking
 * Calling the WorkUnitExecuted() increments the number of work units the worker adapter has executed. This is used by the Control Centre for display purposes
 
 ### Method Stopping()
@@ -37,7 +37,7 @@ Key points:
         protected override async Task<bool> Work() {
             await Task.Delay(10);
             WorkUnitExecuted();
-            return ContinueExecuting;
+            return WorkResult.KeepWorking;
         }
 
         /// <summary>
