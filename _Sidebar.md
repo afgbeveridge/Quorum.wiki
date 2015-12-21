@@ -9,6 +9,9 @@
 * [Build](https://github.com/afgbeveridge/Quorum/wiki/Quorum-Windows-service-build)
 * [Implement the worker](https://github.com/afgbeveridge/Quorum/wiki/Implementing-the-Windows-Service-worker)
 
+**Security considerations**
+* [Notes](https://github.com/afgbeveridge/Quorum/wiki/Quorum-Windows-service-build)
+
 **Guides**
 * [Control Centre Guide](https://github.com/afgbeveridge/Quorum/wiki/Control-Centre)
 * [Configuration Reference](https://github.com/afgbeveridge/Quorum/wiki/Configuration-Reference)
