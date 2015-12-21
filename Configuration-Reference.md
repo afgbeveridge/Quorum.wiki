@@ -7,6 +7,7 @@ Reasonable defaults are provided for all configuration items except quorum.envir
 * _quorum.discoveryPeriodMs_ - the time in milliseconds for each member to wait until checking the quorum state. Default is 30000.
 * _quorum.responseLimit_ - the maximum time in milliseconds for a quorum member to respond to a query. Default 5000.
 * _quorum.transport_ - the transport mechanism to be used - either http or tcp. Default http.
+* _quorum.minimalLogLevel_ - log verbosity control. Levels supported Debug, Info, Warn and Error. Default is Debug.
 
 ### TCP specific
 * _quorum.tcp.backlogSize_ - the number of pending requests allowed. Default 5.
@@ -15,3 +16,7 @@ Reasonable defaults are provided for all configuration items except quorum.envir
 
 ### Windows Service specific
 * _quorum.workerTypeAssembly_ - the assembly that contains a worker implementation for the Windows service to use. No default.
+
+### Security
+* _quorum.customHeader_ - the value of the http/tcp header to be emitted. The default is X-QuorumMember, with a value of the unique node id of the node sending the request
+* _quorum.emitCustomHeader_ - if true, insert the custom header in each outbound request, and expect its presence in any inbound request. Default is true.
