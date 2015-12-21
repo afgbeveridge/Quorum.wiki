@@ -25,6 +25,8 @@ This is the main monitor page for the quorum. Here you can see what machines are
 * amber - part of the quorum, but not the master quorum member
 * green - the quorum master
 
+Changed opacity of a view row is used to indicate if the machine is even reachable. If it is, then the row is fully visible, else it is displayed with a css opacity of 0.6.
+
 An example view is:
 ![](https://github.com/afgbeveridge/Quorum/blob/master/Wiki/Home-Page-Example.PNG)
 
