@@ -11,6 +11,7 @@
 
 **Security considerations**
 * [Notes](https://github.com/afgbeveridge/Quorum/wiki/notes-on-security)
+* [Configure SSL](https://github.com/afgbeveridge/Quorum/wiki/Configuring-SSL-for-use)
 
 **Guides**
 * [Control Centre Guide](https://github.com/afgbeveridge/Quorum/wiki/Control-Centre)
