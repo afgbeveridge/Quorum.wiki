@@ -11,9 +11,13 @@ See [here](https://github.com/afgbeveridge/Quorum/wiki/Configuration-Reference) 
 You must edit quorum.environment in app.config with settings for your environment before building and running the console app.
 
 ## HttpListener configuration
-If you receive errors such as 503 or bad gateway when a quorum member attempts to contact another, it may be that you will need to 'open' the port to HttpListener use. The command below (executed as Admin) allows http traffic for my-PC on port 9999 from 'everyone'.
+If you receive errors such as 503 or bad gateway when a quorum member attempts to contact another, it may be that you will need to 'open' the port to HttpListener use. 
 
-netsh http add urlacl url=http://my-PC:9999/ user=everyone
+The command below (executed as Admin) allows http traffic for my-PC on port 9999 from 'everyone'.
+
+`netsh http add urlacl url=http://my-PC:9999/ user=everyone`
+
+If you continue to encounter problems, ensure that the Windows firewall (or whatever firewall you are using) has port 9999 open.
 
 If the communication sub system fails, it is possible for the quorum to enter a split brain state - which is not good :-)
 
