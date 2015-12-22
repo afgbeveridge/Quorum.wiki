@@ -10,4 +10,4 @@ There is no authentication or authorization directly built into the quorum softw
 
 SimpleRequestValidator includes a virtual method, ExamineAuthentication, which accepts a dictionary of 'directives' - in the case of an http quorum, all the http headers sent by a requester, therefore including an Authorization header (for example) and attendant password if given. There is no support for a 401 response from a quorum member, so authentication approaches must be understood when a request is dispatched.
 
-If one were to employ basic authentication, then the quorum members logically must execute over TLS, which at this moment in time is not yet tested in the base http listener implementation.
+If one were to employ basic authentication, then the quorum members logically must execute over TLS (SSL), which at this moment in time is only supported in the base http listener implementation. However, a number of configuration steps are required to make it operate successfully - see [here](https://github.com/afgbeveridge/Quorum/wiki/Configuring-SSL-for-use).
