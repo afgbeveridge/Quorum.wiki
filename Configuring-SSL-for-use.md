@@ -41,7 +41,7 @@ Assuming no errors are generated, this has created a certificate associated with
 ### 5. Bind the SSL certificate
 As the http quorum implementation uses the C# HttpListener, you must bind the certificate to the port that will be used for secure http communications. This, by default, is 8999. See the configuration reference for further details.
 
-In mmc, under the Personal folder, open the certificate generated in step 3. Locate the thumbprint property under details. Copy it, and remove all spaces and any unicode characters. Let's assume the thumbprint is  dbeaf20763c9398f2b60722b10f5f86e595630dd.
+In mmc, under the Personal folder, open the certificate generated in step 3. Locate the thumbprint property under details. Copy it, and remove all spaces and any unicode characters. Let's assume the thumbprint is  `dbeaf20763c9398f2b60722b10f5f86e595630dd`.
 
 Then, to bind the certificate to the secure port, for the quorum windows service:
 
