@@ -3,6 +3,7 @@ Reasonable defaults are provided for all configuration items except quorum.envir
 ### General
 * _quorum.environment_ - comma separated list of machine names that form the quorum. No default.
 * _quorum.listenerPort_ - the TCP port on which quorum members communicate. Default 9999.
+* _quorum.secureListenerPort_ - the TCP port on which secure communications occur. Default is 8999.
 * _quorum.machine.strength_ - the relative strength of an individual machine. Can be Compute, IO or Memory. Default Compute.
 * _quorum.discoveryPeriodMs_ - the time in milliseconds for each member to wait until checking the quorum state. Default is 30000.
 * _quorum.responseLimit_ - the maximum time in milliseconds for a quorum member to respond to a query. Default 5000.
@@ -20,3 +21,6 @@ Reasonable defaults are provided for all configuration items except quorum.envir
 ### Security
 * _quorum.customHeader_ - the value of the http/tcp header to be emitted. The default is X-QuorumMember, with a value of the unique node id of the node sending the request
 * _quorum.emitCustomHeader_ - if true, insert the custom header in each outbound request, and expect its presence in any inbound request. Default is true.
+* _quorum.maxPayloadLength_ - the maximum size, in bytes, of a request that can be accepted. Default is 4096.
+* _quorum.encryptedTransportRequired_ - if true, require that channels enforce transport level encryption. Default is false.
+* _quorum.byPassCertificateValidation_ - if true, disable normal certificate validation procedures. This setting may be useful for debugging, but is not recommended for production use. Default is false.
