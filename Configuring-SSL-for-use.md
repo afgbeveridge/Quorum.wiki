@@ -1,5 +1,5 @@
 ### Overview
-To be able to activate SSL (TLS) for http, a few steps are required with the 'out of the box' implementation. TCP use of ssl streams is not currently implemented.
+To be able to activate SSL (TLS) for http, a few steps are required with the 'out of the box' implementation. 
 
 If you have your own CA, and ability to issued trusted certificates, then only the SSL binding step is of note.
 
