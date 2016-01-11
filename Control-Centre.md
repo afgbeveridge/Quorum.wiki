@@ -20,13 +20,34 @@ Pressing 'Shallow scan' examines the local network and inserts a comma separated
 An example view is:
 ![](https://github.com/afgbeveridge/Quorum/blob/master/Wiki/Configuration-Example.PNG)
 
+### Analysis behaviour
 Once you have defined quorum members, the Analyze button can be clicked which will display a results pane in line, and attempt to query all members using each protocol (http etc) in turn.
 
-An example results pane is:
-![](https://github.com/afgbeveridge/Quorum/blob/master/Wiki/Configuration-Analysis-Results.PNG)
+Analysis operates in two distinct phases:
+
+1. See what defined machines can be contacted, and if they are quorum aware, ascertain the protocol they are using
+2. If nominally stable, ask each contacted machine to determine if it can contact other apparently contactable machines 
 
 This behaviour can be useful in terms of validating the current configuration. If all is as it should be, then every machine should be contactable and display the same protocol result. If the number of detected protocols is greater than one, then a warning will be displayed. Such a configuration can easily lead to a split brain scenario.
 
+An example warning is:
+![](https://github.com/afgbeveridge/Quorum/blob/master/Wiki/Configuration-Different-Protocols.PNG)
+
+If phase 1 analysis determines there are quorum aware machines using the same protocol and port, then phase 2 analysis commences. This asks each contactable machine to determine if it can successfully contact all the other machines contacted during phase 1. 
+
+Phase 2 analysis is useful in diagnosing inter quorum communications issues. For example, firewall or IP address issues.
+
+An example phase 2 complete discovery is as below.
+![](https://github.com/afgbeveridge/Quorum/blob/master/Wiki/Configuration-Phase2-Results.PNG)
+
+This is interpreted as follows:
+
+1. tony-pc and tony-old-pc responded to queries and both use the http protocol
+2. Machine "d2" was not contactable
+3. Phase 2 analysis shows that d2 is not contactable by either of the contactable machines
+4. An issue is apparent though; tony-pc, while quorum aware, cannot be contacted by tony-old-pc. This indicates a firewall, permissions or other network issue
+
+### Import/Export configuration
 The current configuration implementation uses browser local storage to persist configuration information (this is to minimise the installation requirements). Thus, configuration is local to a particular machine. However, the control centre allows the export and import of configuration, via a simple mechanism.
 
 Pressing Export displays the current configuration, which can be copied and pasted into an Import situation on another machine. An example is:
