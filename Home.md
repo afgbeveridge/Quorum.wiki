@@ -6,5 +6,6 @@ This project provides:
 * An MVC web app for quorum configuration, monitoring and real time log capture
 * A pro forma Windows service implementation for a quorum member
 * A pro forma console app implementation for a quorum member
+* A command line query tool for quorum interaction
 
 The implementation at the time of writing (7th January 2016) is operational with http(s) and tcp(s) implementations, and support for real time log capture with http(s) quorums. 
