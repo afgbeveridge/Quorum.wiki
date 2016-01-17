@@ -15,4 +15,5 @@
 
 **Guides**
 * [Control Centre Guide](https://github.com/afgbeveridge/Quorum/wiki/Control-Centre)
+* [Quorum Interaction Tool](https://github.com/afgbeveridge/Quorum/wiki/Quorum-Interaction-Tool)
 * [Configuration Reference](https://github.com/afgbeveridge/Quorum/wiki/Configuration-Reference)
