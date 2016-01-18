@@ -11,3 +11,5 @@ Type QIT followed by ENTER to see a list of available commands. An example use w
 which queries the current quorum members defined in quorum.config.json. 
 
 All results are emitted to the console as a JSON document, with a property called _Result_, which contains any execution actions output, and a _Success_ property, which is true if the invocation succeeded, otherwise false. Success in this instance means the utility was invoked with acceptable options, not necessarily that the actual quorum action succeeded.
+
+Additionally, if the utility rejected the request, then the exit code of the console app will be 1; otherwise, 0.
