@@ -8,7 +8,7 @@ There are some app settings that are used to control behaviour. All except quoru
 
 See [here](https://github.com/afgbeveridge/Quorum/wiki/Configuration-Reference) for a full list.
 
-You must edit quorum.environment in app.config with settings for your environment before building and running the console app.
+You can edit quorum.environment in app.config with settings for your environment before building and running the console app. If you don't, the first time the QCC home page is accessed, it will send the machines configured in the QCC to each executing quorum member. This data is not cached, and until it is received, each executing quorum member will be in a 'pending configuration' state.
 
 ## HttpListener configuration
 If you receive errors such as 503 or bad gateway when a quorum member attempts to contact another, it may be that you will need to 'open' the port to HttpListener use. 
@@ -17,7 +17,7 @@ The command below (executed as Admin) allows http traffic for my-PC on port 9999
 
 `netsh http add urlacl url=http://my-PC:9999/ user=everyone`
 
-If you continue to encounter problems, ensure that the Windows firewall (or whatever firewall you are using) has port 9999 open.
+If you continue to encounter problems, ensure that the Windows firewall (or whatever firewall you are using) has port 9999 open. If you are using a secure protocol (https or tcps), configuration information is [here.](https://github.com/afgbeveridge/Quorum/wiki/Configuring-SSL-for-use)
 
 If the communication sub system fails, it is possible for the quorum to enter a split brain state - which is not good :-)
 
@@ -27,4 +27,4 @@ Just type _ConsoleQuorum http_ or _ConsoleQuorum tcp_ at a command line. The boo
 Obviously, a more compelling test is to include at least two machines in the quorum. When the app is running, typing x <ENTER> will transition to the death state.
 
 ## Observe behaviour
-If you have set up the control centre as per the previous step, navigating to the web site home page should show at least your machine name as being in existence as a quorum member. If you are using the same transport type (http or tcp) for the console app and the web site, you should see the 'traffic light' relating to your machine name change from red to green.
+If you have set up the control centre as per the previous step, navigating to the QCC web site home page should show at least your machine name as being in existence as a quorum member. If you are using the same transport type (http or tcp) for the console app and the web site, you should see the 'traffic light' relating to your machine name change from red to green.
